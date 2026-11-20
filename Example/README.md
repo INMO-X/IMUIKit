@@ -1,6 +1,6 @@
 # IMUIKit Example
 
-可运行 Demo，依赖公开仓 tag `0.1.0` 的 IMBaseKit 和 IMUIKit 静态库。
+可运行 Demo，依赖公开仓 tag `0.1.2` 的 IMBaseKit 和 IMUIKit 静态库。
 
 ```bash
 cd Example

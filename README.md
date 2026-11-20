@@ -20,8 +20,8 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.0'
-  pod 'IMUIKit',   :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.0'
+  pod 'IMBaseKit', :git => 'https://github.com/INMO-X/IMBaseKit.git', :tag => '0.1.2'
+  pod 'IMUIKit',   :git => 'https://github.com/INMO-X/IMUIKit.git', :tag => '0.1.2'
 end
 
 post_install do |installer|
@@ -39,7 +39,7 @@ end
 
 页面基类和列表 cell / section 的 `deinit` 会在 `IMLogger.shared.enable == true` 时打日志。这段不靠编译期 `DEBUG`，Release 静态库里仍然在。
 
-依赖版本与打这个包时一致：IMBaseKit 0.1.0、ActiveLabel 1.1.0、Kingfisher 8.12.0、RxSwift / RxCocoa 6.9.0、SnapKit 5.7.1、Then 3.0.0、TZImagePickerController 3.8.12、MJRefresh 3.7.9。
+依赖版本与打这个包时一致：IMBaseKit 0.1.2、ActiveLabel 1.1.0、Kingfisher 8.12.0、RxSwift / RxCocoa 6.9.0、SnapKit 5.7.1、Then 3.0.0、TZImagePickerController 3.8.12、MJRefresh 3.7.9。
 
 ## 宿主 Info.plist
 
@@ -47,7 +47,7 @@ end
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.0` 检查 bundle 图片，并打开 Toast、Alert 和带返回按钮的下一页。
+[Example/](Example/) 用 tag `0.1.2` 检查 bundle 图片，并打开 Toast、Alert 和带返回按钮的下一页。
 
 ```bash
 cd Example

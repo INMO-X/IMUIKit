@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMUIKit'
-  s.version          = '0.1.0'
+  s.version          = '0.1.2'
   s.summary          = 'INMO X Project UI Components (static XCFramework)'
   s.description      = <<-DESC
   INMO X 项目私有 UI 组件库的静态二进制。
@@ -45,7 +45,7 @@ Pod::Spec.new do |s|
     ]
   }
 
-  s.dependency 'IMBaseKit', '0.1.0'
+  s.dependency 'IMBaseKit', '0.1.2'
   s.dependency 'ActiveLabel', '1.1.0'
   s.dependency 'Kingfisher', '8.12.0'
   s.dependency 'RxCocoa', '6.9.0'
